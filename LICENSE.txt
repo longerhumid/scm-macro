@@ -1,0 +1,39 @@
+SCM MACRO LICENSE
+
+Copyright (c) 2026 longerhumid. All rights reserved.
+
+"The app" means SCM Macro: its program, installer, source code, design, icon,
+pictures, texts and included combo.
+
+1. What you may do
+   You may download the app from https://github.com/longerhumid/scm-macro and
+   install and use it, unchanged, for yourself and for free.
+
+2. What you may not do without written permission from longerhumid
+   - copy, upload, share, sell, rent or give away the app or any part of it
+     (sharing a link to the page above is fine)
+   - change the app, or make something else based on it
+   - decompile, take apart or otherwise try to get its source code
+   - use its code, or any part of it, in another program
+   - present the app as your own, or remove this license or the copyright line
+
+3. Parts made by others
+   The app contains software made by others, such as Python, NumPy, DXcam,
+   comtypes, Qt for Python (PySide6), Tcl/Tk and PyInstaller. Each has its own
+   license, found in the "licenses" folder of the installed app. This license
+   does not limit any right those licenses give you. In particular, you may
+   replace the Qt files, which are under the LGPL version 3, with your own
+   version, and take the app apart as far as needed to fix problems with that.
+
+4. The law comes first
+   Nothing here takes away rights that the law, or the GitHub Terms of Service
+   for what is published on GitHub, gives you and that can't be waived.
+
+5. No warranty
+   The app is provided "as is", without any warranty. You use it at your own
+   risk. As far as the law allows, longerhumid is not liable for any damage or
+   loss from using it, including the loss of a game account.
+
+6. End
+   If you break these rules, your permission to use the app ends, and you must
+   delete every copy you have.
